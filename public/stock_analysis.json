@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-12T20:35:31+02:00",
+  "actualizado": "2026-12-13T11:11:49+02:00",
   "fuente": "Tu inventario (Firestore) + búsqueda pública de Vinted",
   "total_stock": 24,
   "analizados": 24,
@@ -12,17 +12,23 @@
       "mi_precio": 10.0,
       "coste": 2.5,
       "mercado": {
-        "anuncios": 77,
+        "anuncios": 75,
         "vistos": 96,
         "min": 1.0,
-        "mediana": 2.8,
+        "mediana": 3.0,
         "max": 84.99,
         "p25": 1.0,
         "likes_mediana": 2,
-        "likes_max": 31
+        "likes_max": 33
       },
       "veredicto": "caro",
       "ejemplos": [
+        {
+          "titulo": "Tarjetas NFC google",
+          "precio": 2.5,
+          "likes": 33,
+          "url": "https://www.vinted.es/items/10741781578-tarjetas-nfc-google"
+        },
         {
           "titulo": "Tarjetas NFC configurables",
           "precio": 1.0,
@@ -34,12 +40,6 @@
           "precio": 1.0,
           "likes": 29,
           "url": "https://www.vinted.es/items/10787506715-tarjetas-nfc-de-google-review"
-        },
-        {
-          "titulo": "Tarjetas NFC",
-          "precio": 1.0,
-          "likes": 21,
-          "url": "https://www.vinted.es/items/10850943062-tarjetas-nfc"
         }
       ]
     },
@@ -51,73 +51,34 @@
       "mi_precio": 85.0,
       "coste": 35.0,
       "mercado": {
-        "anuncios": 53,
+        "anuncios": 54,
         "vistos": 96,
-        "min": 9.4,
-        "mediana": 45.0,
-        "max": 125.0,
-        "p25": 30.0,
-        "likes_mediana": 5,
-        "likes_max": 152
+        "min": 12.0,
+        "mediana": 41.0,
+        "max": 250.0,
+        "p25": 35.0,
+        "likes_mediana": 7.0,
+        "likes_max": 160
       },
       "veredicto": "caro",
       "ejemplos": [
         {
           "titulo": "Asics Gel-Evate 3 Running Shoes",
           "precio": 99.0,
-          "likes": 152,
+          "likes": 160,
           "url": "https://www.vinted.es/items/11027074674-asics-gel-evate-3-running-shoes"
         },
         {
-          "titulo": "Kiko Kostadinov x Asics Novalis Gel-Styrax Graphite Grey and",
-          "precio": 125.0,
-          "likes": 120,
-          "url": "https://www.vinted.es/items/9844206180-kiko-kostadinov-x-asics-novalis-gel-styrax-graphite-grey-and-blue-mule-sneakers"
+          "titulo": "Asics gel",
+          "precio": 40.0,
+          "likes": 40,
+          "url": "https://www.vinted.es/items/11171247683-asics-gel"
         },
         {
-          "titulo": "ASICS Gel Kayano 14",
-          "precio": 50.0,
-          "likes": 61,
-          "url": "https://www.vinted.es/items/11185022075-asics-gel-kayano-14"
-        }
-      ]
-    },
-    {
-      "nombre": "Asics Gel Nyc Cream",
-      "talla": "43",
-      "imagen": "https://i8.amplience.net/i/jpl/jd_729151_a?qlt=92",
-      "unidades": 1,
-      "mi_precio": 60.0,
-      "coste": 0.0,
-      "mercado": {
-        "anuncios": 72,
-        "vistos": 96,
-        "min": 15.0,
-        "mediana": 56.1,
-        "max": 150.0,
-        "p25": 40.0,
-        "likes_mediana": 10.0,
-        "likes_max": 98
-      },
-      "veredicto": "de mercado",
-      "ejemplos": [
-        {
-          "titulo": "Asics Gel -NYC schoenen",
-          "precio": 100.0,
-          "likes": 98,
-          "url": "https://www.vinted.es/items/10870711367-asics-gel-nyc-schoenen"
-        },
-        {
-          "titulo": "Paire de Baskets Asics Gel NYC beige très bonne état taille ",
-          "precio": 64.9,
-          "likes": 57,
-          "url": "https://www.vinted.es/items/11130997306-paire-de-baskets-asics-gel-nyc-beige-tres-bonne-etat-taille-39"
-        },
-        {
-          "titulo": "Sneakers ASICS Gel NYC Misura 43.5",
-          "precio": 65.0,
-          "likes": 49,
-          "url": "https://www.vinted.es/items/9897013978-sneakers-asics-gel-nyc-misura-435"
+          "titulo": "Asics gel nimbus 16",
+          "precio": 60.0,
+          "likes": 29,
+          "url": "https://www.vinted.es/items/11154717032-asics-gel-nimbus-16"
         }
       ]
     },
@@ -129,13 +90,13 @@
       "mi_precio": 90.0,
       "coste": 25.0,
       "mercado": {
-        "anuncios": 92,
+        "anuncios": 93,
         "vistos": 96,
         "min": 18.0,
-        "mediana": 85.5,
-        "max": 320.0,
-        "p25": 70.0,
-        "likes_mediana": 14.0,
+        "mediana": 85.0,
+        "max": 280.0,
+        "p25": 69.99,
+        "likes_mediana": 13,
         "likes_max": 251
       },
       "veredicto": "de mercado",
@@ -149,7 +110,7 @@
         {
           "titulo": "ASICS Gel-Cumulus 16 sneakers bordeaux/roze",
           "precio": 90.0,
-          "likes": 239,
+          "likes": 240,
           "url": "https://www.vinted.es/items/10271599100-asics-gel-cumulus-16-sneakers-bordeauxroze"
         },
         {
@@ -168,34 +129,34 @@
       "mi_precio": 25.0,
       "coste": 30.0,
       "mercado": {
-        "anuncios": 16,
+        "anuncios": 18,
         "vistos": 96,
         "min": 7.0,
-        "mediana": 23.5,
+        "mediana": 25.0,
         "max": 90.0,
         "p25": 10.0,
-        "likes_mediana": 8.5,
-        "likes_max": 168
+        "likes_mediana": 9.0,
+        "likes_max": 169
       },
       "veredicto": "de mercado",
       "ejemplos": [
         {
           "titulo": "Nike tn negras talla 40",
           "precio": 25.0,
-          "likes": 168,
+          "likes": 169,
           "url": "https://www.vinted.es/items/10648161863-nike-tn-negras-talla-40"
+        },
+        {
+          "titulo": "Nike Tn negras",
+          "precio": 90.0,
+          "likes": 42,
+          "url": "https://www.vinted.es/items/5475083507-nike-tn-negras"
         },
         {
           "titulo": "Nike TN negras",
           "precio": 33.0,
-          "likes": 24,
+          "likes": 25,
           "url": "https://www.vinted.es/items/10841764147-nike-tn-negras"
-        },
-        {
-          "titulo": "Nike TN negras",
-          "precio": 9.0,
-          "likes": 16,
-          "url": "https://www.vinted.es/items/11146531469-nike-tn-negras"
         }
       ]
     },
@@ -211,8 +172,8 @@
         "vistos": 96,
         "min": 13.0,
         "mediana": 40.0,
-        "max": 150.0,
-        "p25": 30.0,
+        "max": 220.0,
+        "p25": 29.0,
         "likes_mediana": 5.0,
         "likes_max": 106
       },
@@ -225,16 +186,16 @@
           "url": "https://www.vinted.es/items/8848972460-stussy-gradient-knit-sweater-desert-yellow-fade-size-lxl"
         },
         {
-          "titulo": "Jersey stüssy negro",
-          "precio": 55.0,
-          "likes": 105,
-          "url": "https://www.vinted.es/items/6952247088-jersey-stussy-negro"
-        },
-        {
           "titulo": "Jersey Stussy",
           "precio": 27.0,
           "likes": 90,
           "url": "https://www.vinted.es/items/9202377725-jersey-stussy"
+        },
+        {
+          "titulo": "Stussy 80 jersey black",
+          "precio": 50.0,
+          "likes": 74,
+          "url": "https://www.vinted.es/items/9017531394-stussy-80-jersey-black"
         }
       ]
     },
@@ -250,8 +211,8 @@
         "vistos": 96,
         "min": 13.0,
         "mediana": 40.0,
-        "max": 150.0,
-        "p25": 30.0,
+        "max": 220.0,
+        "p25": 29.0,
         "likes_mediana": 5.0,
         "likes_max": 106
       },
@@ -264,16 +225,16 @@
           "url": "https://www.vinted.es/items/8848972460-stussy-gradient-knit-sweater-desert-yellow-fade-size-lxl"
         },
         {
-          "titulo": "Jersey stüssy negro",
-          "precio": 55.0,
-          "likes": 105,
-          "url": "https://www.vinted.es/items/6952247088-jersey-stussy-negro"
-        },
-        {
           "titulo": "Jersey Stussy",
           "precio": 27.0,
           "likes": 90,
           "url": "https://www.vinted.es/items/9202377725-jersey-stussy"
+        },
+        {
+          "titulo": "Stussy 80 jersey black",
+          "precio": 50.0,
+          "likes": 74,
+          "url": "https://www.vinted.es/items/9017531394-stussy-80-jersey-black"
         }
       ]
     },
@@ -285,17 +246,23 @@
       "mi_precio": 50.0,
       "coste": 18.5,
       "mercado": {
-        "anuncios": 83,
+        "anuncios": 87,
         "vistos": 96,
-        "min": 10.0,
-        "mediana": 44.9,
-        "max": 124.5,
-        "p25": 28.95,
-        "likes_mediana": 10,
-        "likes_max": 130
+        "min": 15.0,
+        "mediana": 45.0,
+        "max": 120.0,
+        "p25": 30.0,
+        "likes_mediana": 15,
+        "likes_max": 136
       },
       "veredicto": "de mercado",
       "ejemplos": [
+        {
+          "titulo": "Chaleco The North Face negro",
+          "precio": 40.0,
+          "likes": 136,
+          "url": "https://www.vinted.es/items/11155604201-chaleco-the-north-face-negro"
+        },
         {
           "titulo": "Chaqueta de north face",
           "precio": 30.0,
@@ -303,15 +270,9 @@
           "url": "https://www.vinted.es/items/10811552214-chaqueta-de-north-face"
         },
         {
-          "titulo": "The North Face Women’s Long Grey Hooded Puffer Coat – Size L",
-          "precio": 63.95,
-          "likes": 106,
-          "url": "https://www.vinted.es/items/11162140443-the-north-face-womens-long-grey-hooded-puffer-coat-size-l-old-money-descripcion"
-        },
-        {
           "titulo": "Chaqueta North face",
           "precio": 80.0,
-          "likes": 90,
+          "likes": 92,
           "url": "https://www.vinted.es/items/11032936758-chaqueta-north-face"
         }
       ]
@@ -324,13 +285,13 @@
       "mi_precio": 80.0,
       "coste": 0.0,
       "mercado": {
-        "anuncios": 87,
+        "anuncios": 86,
         "vistos": 96,
-        "min": 10.0,
-        "mediana": 79.95,
+        "min": 18.0,
+        "mediana": 79.47,
         "max": 325.0,
-        "p25": 56.99,
-        "likes_mediana": 5,
+        "p25": 59.99,
+        "likes_mediana": 6.0,
         "likes_max": 156
       },
       "veredicto": "de mercado",
@@ -342,16 +303,16 @@
           "url": "https://www.vinted.es/items/6955976499-asics-kayano-14-negras"
         },
         {
+          "titulo": "Asics gel kayano 14 maroon",
+          "precio": 129.99,
+          "likes": 133,
+          "url": "https://www.vinted.es/items/7644889236-asics-gel-kayano-14-maroon"
+        },
+        {
           "titulo": "Asics Kayano 14 Grises",
           "precio": 70.0,
           "likes": 133,
           "url": "https://www.vinted.es/items/8755872855-asics-kayano-14-grises"
-        },
-        {
-          "titulo": "Asics gel kayano 14 maroon",
-          "precio": 129.99,
-          "likes": 132,
-          "url": "https://www.vinted.es/items/7644889236-asics-gel-kayano-14-maroon"
         }
       ]
     },
@@ -363,13 +324,13 @@
       "mi_precio": 80.0,
       "coste": 35.0,
       "mercado": {
-        "anuncios": 87,
+        "anuncios": 86,
         "vistos": 96,
-        "min": 10.0,
-        "mediana": 79.95,
+        "min": 18.0,
+        "mediana": 79.47,
         "max": 325.0,
-        "p25": 56.99,
-        "likes_mediana": 5,
+        "p25": 59.99,
+        "likes_mediana": 6.0,
         "likes_max": 156
       },
       "veredicto": "de mercado",
@@ -381,16 +342,55 @@
           "url": "https://www.vinted.es/items/6955976499-asics-kayano-14-negras"
         },
         {
+          "titulo": "Asics gel kayano 14 maroon",
+          "precio": 129.99,
+          "likes": 133,
+          "url": "https://www.vinted.es/items/7644889236-asics-gel-kayano-14-maroon"
+        },
+        {
           "titulo": "Asics Kayano 14 Grises",
           "precio": 70.0,
           "likes": 133,
           "url": "https://www.vinted.es/items/8755872855-asics-kayano-14-grises"
+        }
+      ]
+    },
+    {
+      "nombre": "Asics Gel Nyc Cream",
+      "talla": "43",
+      "imagen": "https://i8.amplience.net/i/jpl/jd_729151_a?qlt=92",
+      "unidades": 1,
+      "mi_precio": 60.0,
+      "coste": 0.0,
+      "mercado": {
+        "anuncios": 71,
+        "vistos": 96,
+        "min": 15.0,
+        "mediana": 65.0,
+        "max": 1000.0,
+        "p25": 45.0,
+        "likes_mediana": 10,
+        "likes_max": 101
+      },
+      "veredicto": "barato",
+      "ejemplos": [
+        {
+          "titulo": "Asics Gel -NYC schoenen",
+          "precio": 100.0,
+          "likes": 101,
+          "url": "https://www.vinted.es/items/10870711367-asics-gel-nyc-schoenen"
         },
         {
-          "titulo": "Asics gel kayano 14 maroon",
-          "precio": 129.99,
-          "likes": 132,
-          "url": "https://www.vinted.es/items/7644889236-asics-gel-kayano-14-maroon"
+          "titulo": "Asics Gel-NYC Cream Rose Water",
+          "precio": 75.0,
+          "likes": 66,
+          "url": "https://www.vinted.es/items/11128062575-asics-gel-nyc-cream-rose-water"
+        },
+        {
+          "titulo": "Asics Gel-NYC cream pink silver sneakers - eu 38",
+          "precio": 20.0,
+          "likes": 63,
+          "url": "https://www.vinted.es/items/11188835291-asics-gel-nyc-cream-pink-silver-sneakers-eu-38"
         }
       ]
     },
@@ -402,13 +402,13 @@
       "mi_precio": 80.0,
       "coste": 35.0,
       "mercado": {
-        "anuncios": 69,
+        "anuncios": 68,
         "vistos": 96,
-        "min": 10.0,
+        "min": 35.0,
         "mediana": 110.0,
-        "max": 150.0,
-        "p25": 65.0,
-        "likes_mediana": 7,
+        "max": 200.0,
+        "p25": 75.0,
+        "likes_mediana": 8.0,
         "likes_max": 158
       },
       "veredicto": "barato",
@@ -420,16 +420,16 @@
           "url": "https://www.vinted.es/items/10293872036-asics-gel-kayano-20-cecilie-bahnsen-olive"
         },
         {
+          "titulo": "Basket Asics GEL 1130",
+          "precio": 35.0,
+          "likes": 115,
+          "url": "https://www.vinted.es/items/11189342406-basket-asics-gel-1130"
+        },
+        {
           "titulo": "Asics gel 1130 ash rock",
           "precio": 115.0,
           "likes": 92,
           "url": "https://www.vinted.es/items/9800287458-asics-gel-1130-ash-rock"
-        },
-        {
-          "titulo": "ASICS Silver and Black Sneaker",
-          "precio": 10.0,
-          "likes": 70,
-          "url": "https://www.vinted.es/items/10868325439-asics-silver-and-black-sneaker"
         }
       ]
     },
@@ -441,13 +441,13 @@
       "mi_precio": 55.0,
       "coste": 20.0,
       "mercado": {
-        "anuncios": 86,
+        "anuncios": 87,
         "vistos": 96,
-        "min": 30.0,
-        "mediana": 117.0,
+        "min": 8.0,
+        "mediana": 119.0,
         "max": 290.0,
         "p25": 110.0,
-        "likes_mediana": 12.0,
+        "likes_mediana": 11,
         "likes_max": 206
       },
       "veredicto": "barato",
@@ -460,15 +460,15 @@
         },
         {
           "titulo": "Ugg Tasman",
-          "precio": 70.0,
-          "likes": 143,
-          "url": "https://www.vinted.es/items/7182197187-ugg-tasman"
+          "precio": 65.0,
+          "likes": 131,
+          "url": "https://www.vinted.es/items/8363188405-ugg-tasman"
         },
         {
           "titulo": "Ugg Tasman",
-          "precio": 65.0,
-          "likes": 129,
-          "url": "https://www.vinted.es/items/8363188405-ugg-tasman"
+          "precio": 115.0,
+          "likes": 127,
+          "url": "https://www.vinted.es/items/6158942241-ugg-tasman"
         }
       ]
     },
@@ -480,13 +480,13 @@
       "mi_precio": 50.0,
       "coste": 20.0,
       "mercado": {
-        "anuncios": 84,
+        "anuncios": 83,
         "vistos": 96,
         "min": 15.0,
         "mediana": 110.0,
         "max": 280.0,
         "p25": 50.0,
-        "likes_mediana": 17.0,
+        "likes_mediana": 18,
         "likes_max": 167
       },
       "veredicto": "barato",
@@ -498,16 +498,16 @@
           "url": "https://www.vinted.es/items/8382602089-nike-x-nocta-nrg-tech-fleece"
         },
         {
+          "titulo": "Nike x NOCTA Tech Fleece Trainingspak Black/Yellow – XL/XXL",
+          "precio": 100.0,
+          "likes": 154,
+          "url": "https://www.vinted.es/items/10955015806-nike-x-nocta-tech-fleece-trainingspak-blackyellow-xlxxl"
+        },
+        {
           "titulo": "Nike tech Nocta",
           "precio": 110.0,
           "likes": 149,
           "url": "https://www.vinted.es/items/7484578482-nike-tech-nocta"
-        },
-        {
-          "titulo": "Nike x NOCTA Tech Fleece Trainingspak Black/Yellow – XL/XXL",
-          "precio": 100.0,
-          "likes": 146,
-          "url": "https://www.vinted.es/items/10955015806-nike-x-nocta-tech-fleece-trainingspak-blackyellow-xlxxl"
         }
       ]
     },
@@ -519,13 +519,13 @@
       "mi_precio": 50.0,
       "coste": 20.0,
       "mercado": {
-        "anuncios": 84,
+        "anuncios": 83,
         "vistos": 96,
         "min": 15.0,
         "mediana": 110.0,
         "max": 280.0,
         "p25": 50.0,
-        "likes_mediana": 17.0,
+        "likes_mediana": 18,
         "likes_max": 167
       },
       "veredicto": "barato",
@@ -537,16 +537,16 @@
           "url": "https://www.vinted.es/items/8382602089-nike-x-nocta-nrg-tech-fleece"
         },
         {
+          "titulo": "Nike x NOCTA Tech Fleece Trainingspak Black/Yellow – XL/XXL",
+          "precio": 100.0,
+          "likes": 154,
+          "url": "https://www.vinted.es/items/10955015806-nike-x-nocta-tech-fleece-trainingspak-blackyellow-xlxxl"
+        },
+        {
           "titulo": "Nike tech Nocta",
           "precio": 110.0,
           "likes": 149,
           "url": "https://www.vinted.es/items/7484578482-nike-tech-nocta"
-        },
-        {
-          "titulo": "Nike x NOCTA Tech Fleece Trainingspak Black/Yellow – XL/XXL",
-          "precio": 100.0,
-          "likes": 146,
-          "url": "https://www.vinted.es/items/10955015806-nike-x-nocta-tech-fleece-trainingspak-blackyellow-xlxxl"
         }
       ]
     },
@@ -636,13 +636,13 @@
       "mi_precio": 20.0,
       "coste": 10.0,
       "mercado": {
-        "anuncios": 60,
+        "anuncios": 57,
         "vistos": 96,
         "min": 15.0,
         "mediana": 55.0,
         "max": 180.0,
-        "p25": 39.99,
-        "likes_mediana": 13.0,
+        "p25": 36.0,
+        "likes_mediana": 13,
         "likes_max": 399
       },
       "veredicto": "barato",
@@ -656,7 +656,7 @@
         {
           "titulo": "Pantalon Alo Yoga  – Noir",
           "precio": 45.65,
-          "likes": 153,
+          "likes": 156,
           "url": "https://www.vinted.es/items/10534097988-pantalon-alo-yoga-noir"
         },
         {
@@ -675,33 +675,33 @@
       "mi_precio": 20.0,
       "coste": 0.0,
       "mercado": {
-        "anuncios": 73,
+        "anuncios": 70,
         "vistos": 96,
-        "min": 6.0,
-        "mediana": 42.0,
+        "min": 12.0,
+        "mediana": 50.0,
         "max": 400.0,
-        "p25": 24.0,
-        "likes_mediana": 13,
-        "likes_max": 235
+        "p25": 25.0,
+        "likes_mediana": 13.0,
+        "likes_max": 236
       },
       "veredicto": "barato",
       "ejemplos": [
         {
           "titulo": "Chaqueta alo yoga",
           "precio": 40.0,
-          "likes": 235,
+          "likes": 236,
           "url": "https://www.vinted.es/items/8708160194-chaqueta-alo-yoga"
         },
         {
           "titulo": "alo yoga conjunto top deportivo y legging",
           "precio": 175.0,
-          "likes": 168,
+          "likes": 169,
           "url": "https://www.vinted.es/items/8880602971-alo-yoga-conjunto-top-deportivo-y-legging"
         },
         {
           "titulo": "Pantalon Alo Yoga  – Noir",
           "precio": 45.65,
-          "likes": 153,
+          "likes": 156,
           "url": "https://www.vinted.es/items/10534097988-pantalon-alo-yoga-noir"
         }
       ]
@@ -718,9 +718,9 @@
         "vistos": 96,
         "min": 18.0,
         "mediana": 120.0,
-        "max": 350.0,
+        "max": 300.0,
         "p25": 110.0,
-        "likes_mediana": 7.5,
+        "likes_mediana": 8.0,
         "likes_max": 181
       },
       "veredicto": "barato",
@@ -753,34 +753,34 @@
       "mi_precio": 25.0,
       "coste": 0.0,
       "mercado": {
-        "anuncios": 92,
+        "anuncios": 94,
         "vistos": 96,
-        "min": 21.0,
+        "min": 20.0,
         "mediana": 120.0,
         "max": 750.0,
         "p25": 69.95,
-        "likes_mediana": 5.5,
-        "likes_max": 55
+        "likes_mediana": 5.0,
+        "likes_max": 61
       },
       "veredicto": "barato",
       "ejemplos": [
         {
           "titulo": "The North Face Vintage Mountain Light Gore-Tex Shell Jacket ",
           "precio": 79.95,
-          "likes": 55,
+          "likes": 61,
           "url": "https://www.vinted.es/items/11101485857-the-north-face-vintage-mountain-light-gore-tex-shell-jacket-navy-blue-black-gorpcore-l"
-        },
-        {
-          "titulo": "Veste Coupe-Vent The North Face Femme S 36 Blanche et Noire ",
-          "precio": 48.0,
-          "likes": 36,
-          "url": "https://www.vinted.es/items/10967097471-veste-coupe-vent-the-north-face-femme-s-36-blanche-et-noire-a-capuche-outdoor-streetwear"
         },
         {
           "titulo": "The North Face HyVent Waterproof Hooded Rain Shell Jacket Bl",
           "precio": 49.95,
-          "likes": 32,
+          "likes": 41,
           "url": "https://www.vinted.es/items/11163097632-the-north-face-hyvent-waterproof-hooded-rain-shell-jacket-black-gorpcore-womens-l-10212"
+        },
+        {
+          "titulo": "Veste Coupe-Vent The North Face Femme S 36 Blanche et Noire ",
+          "precio": 48.0,
+          "likes": 37,
+          "url": "https://www.vinted.es/items/10967097471-veste-coupe-vent-the-north-face-femme-s-36-blanche-et-noire-a-capuche-outdoor-streetwear"
         }
       ]
     },
@@ -798,27 +798,27 @@
         "mediana": 61.5,
         "max": 220.0,
         "p25": 45.0,
-        "likes_mediana": 9.0,
-        "likes_max": 326
+        "likes_mediana": 8.5,
+        "likes_max": 324
       },
       "veredicto": "barato",
       "ejemplos": [
         {
           "titulo": "Zapatillas samba con lentejuelas de adidas talla 38",
           "precio": 84.5,
-          "likes": 326,
+          "likes": 324,
           "url": "https://www.vinted.es/items/10628593950-zapatillas-samba-con-lentejuelas-de-adidas-talla-38"
         },
         {
           "titulo": "Zapatillas Adidas samba brillantes",
           "precio": 137.0,
-          "likes": 171,
+          "likes": 173,
           "url": "https://www.vinted.es/items/9255108925-zapatillas-adidas-samba-brillantes"
         },
         {
           "titulo": "Adidas Wales Bonner Samba Silver",
           "precio": 90.0,
-          "likes": 152,
+          "likes": 155,
           "url": "https://www.vinted.es/items/10006315781-adidas-wales-bonner-samba-silver"
         }
       ]
@@ -837,27 +837,27 @@
         "mediana": 61.5,
         "max": 220.0,
         "p25": 45.0,
-        "likes_mediana": 9.0,
-        "likes_max": 326
+        "likes_mediana": 8.5,
+        "likes_max": 324
       },
       "veredicto": "barato",
       "ejemplos": [
         {
           "titulo": "Zapatillas samba con lentejuelas de adidas talla 38",
           "precio": 84.5,
-          "likes": 326,
+          "likes": 324,
           "url": "https://www.vinted.es/items/10628593950-zapatillas-samba-con-lentejuelas-de-adidas-talla-38"
         },
         {
           "titulo": "Zapatillas Adidas samba brillantes",
           "precio": 137.0,
-          "likes": 171,
+          "likes": 173,
           "url": "https://www.vinted.es/items/9255108925-zapatillas-adidas-samba-brillantes"
         },
         {
           "titulo": "Adidas Wales Bonner Samba Silver",
           "precio": 90.0,
-          "likes": 152,
+          "likes": 155,
           "url": "https://www.vinted.es/items/10006315781-adidas-wales-bonner-samba-silver"
         }
       ]
@@ -906,12 +906,12 @@
   "top_compras": [
     {
       "nombre": "TN Negras",
-      "score": 3.65,
-      "demanda": 8.5,
-      "competencia": 16,
-      "precio_venta_sugerido": 23.5,
-      "precio_compra_max": 12.93,
-      "motivo": "8 ❤ de media · 16 anuncios parecidos"
+      "score": 3.57,
+      "demanda": 9.0,
+      "competencia": 18,
+      "precio_venta_sugerido": 25.0,
+      "precio_compra_max": 13.75,
+      "motivo": "9 ❤ de media · 18 anuncios parecidos"
     },
     {
       "nombre": "Cinturon Mont Blanc 120cm",
@@ -924,57 +924,57 @@
     },
     {
       "nombre": "Alo Yoga Blanca",
-      "score": 2.0,
-      "demanda": 13.0,
-      "competencia": 60,
+      "score": 2.09,
+      "demanda": 13,
+      "competencia": 57,
       "precio_venta_sugerido": 55.0,
       "precio_compra_max": 30.25,
-      "motivo": "13 ❤ de media · 60 anuncios parecidos"
+      "motivo": "13 ❤ de media · 57 anuncios parecidos"
     },
     {
       "nombre": "Nike Tech Nocta",
-      "score": 1.91,
-      "demanda": 17.0,
-      "competencia": 84,
+      "score": 2.04,
+      "demanda": 18,
+      "competencia": 83,
       "precio_venta_sugerido": 110.0,
       "precio_compra_max": 60.5,
-      "motivo": "17 ❤ de media · 84 anuncios parecidos"
+      "motivo": "18 ❤ de media · 83 anuncios parecidos"
     },
     {
       "nombre": "Alo Yoga Negra",
-      "score": 1.69,
-      "demanda": 13,
-      "competencia": 73,
-      "precio_venta_sugerido": 42.0,
-      "precio_compra_max": 23.1,
-      "motivo": "13 ❤ de media · 73 anuncios parecidos"
+      "score": 1.75,
+      "demanda": 13.0,
+      "competencia": 70,
+      "precio_venta_sugerido": 50.0,
+      "precio_compra_max": 27.5,
+      "motivo": "13 ❤ de media · 70 anuncios parecidos"
     },
     {
-      "nombre": "Asics Gel Cumulus 16’ Burgundy",
-      "score": 1.47,
-      "demanda": 14.0,
-      "competencia": 92,
-      "precio_venta_sugerido": 85.5,
-      "precio_compra_max": 47.03,
-      "motivo": "14 ❤ de media · 92 anuncios parecidos"
-    },
-    {
-      "nombre": "UGG Tasman Beige",
-      "score": 1.35,
-      "demanda": 12.0,
-      "competencia": 86,
-      "precio_venta_sugerido": 117.0,
-      "precio_compra_max": 64.35,
-      "motivo": "12 ❤ de media · 86 anuncios parecidos"
+      "nombre": "Chaqueta North Face Negra",
+      "score": 1.65,
+      "demanda": 15,
+      "competencia": 87,
+      "precio_venta_sugerido": 45.0,
+      "precio_compra_max": 24.75,
+      "motivo": "15 ❤ de media · 87 anuncios parecidos"
     },
     {
       "nombre": "Asics Gel Nyc Cream",
-      "score": 1.34,
-      "demanda": 10.0,
-      "competencia": 72,
-      "precio_venta_sugerido": 56.1,
-      "precio_compra_max": 30.86,
-      "motivo": "10 ❤ de media · 72 anuncios parecidos"
+      "score": 1.36,
+      "demanda": 10,
+      "competencia": 71,
+      "precio_venta_sugerido": 65.0,
+      "precio_compra_max": 35.75,
+      "motivo": "10 ❤ de media · 71 anuncios parecidos"
+    },
+    {
+      "nombre": "Asics Gel Cumulus 16’ Burgundy",
+      "score": 1.36,
+      "demanda": 13,
+      "competencia": 93,
+      "precio_venta_sugerido": 85.0,
+      "precio_compra_max": 46.75,
+      "motivo": "13 ❤ de media · 93 anuncios parecidos"
     }
   ]
 }
