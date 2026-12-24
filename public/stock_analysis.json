@@ -1,87 +1,9 @@
 {
-  "actualizado": "2026-12-24T03:36:33+02:00",
+  "actualizado": "2026-12-24T12:43:54+02:00",
   "fuente": "Tu inventario (Firestore) + búsqueda pública de Vinted",
   "total_stock": 24,
   "analizados": 24,
   "articulos": [
-    {
-      "nombre": "Asics Gel Nyc Silver Gray",
-      "talla": "42",
-      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTr8RnBMZ9MRdz8S2EgnQJ-JhaofCPR3LkkmM9Mu94l5Q&s=10",
-      "unidades": 1,
-      "mi_precio": 80.0,
-      "coste": 35.0,
-      "mercado": {
-        "anuncios": 73,
-        "vistos": 96,
-        "min": 22.0,
-        "mediana": 58.0,
-        "max": 140.0,
-        "p25": 40.0,
-        "likes_mediana": 15,
-        "likes_max": 175
-      },
-      "veredicto": "caro",
-      "ejemplos": [
-        {
-          "titulo": "Asics Gel NYC Azul Blanco",
-          "precio": 45.0,
-          "likes": 175,
-          "url": "https://www.vinted.es/items/11302098086-asics-gel-nyc-azul-blanco"
-        },
-        {
-          "titulo": "Asics Gel-Kahana 8 – Taglia 41.5 – Nuove con cartellino e sc",
-          "precio": 58.0,
-          "likes": 94,
-          "url": "https://www.vinted.es/items/11285489620-asics-gel-kahana-8-taglia-415-nuove-con-cartellino-e-scatola"
-        },
-        {
-          "titulo": "Asics GEL-NYC cream/rose water talla 38 mujer",
-          "precio": 60.0,
-          "likes": 60,
-          "url": "https://www.vinted.es/items/11296616539-asics-gel-nyc-creamrose-water-talla-38-mujer"
-        }
-      ]
-    },
-    {
-      "nombre": "Nike Tech Nocta",
-      "talla": "S",
-      "imagen": "data:image/jpeg;base64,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",
-      "unidades": 1,
-      "mi_precio": 50.0,
-      "coste": 20.0,
-      "mercado": {
-        "anuncios": 92,
-        "vistos": 96,
-        "min": 1.0,
-        "mediana": 30.0,
-        "max": 90.0,
-        "p25": 19.95,
-        "likes_mediana": 11.0,
-        "likes_max": 48
-      },
-      "veredicto": "caro",
-      "ejemplos": [
-        {
-          "titulo": "Veste Nike tech fleece grise",
-          "precio": 55.0,
-          "likes": 48,
-          "url": "https://www.vinted.es/items/11277415733-veste-nike-tech-fleece-grise"
-        },
-        {
-          "titulo": "Bas Nike Tech gris 2024 - authentique",
-          "precio": 50.0,
-          "likes": 42,
-          "url": "https://www.vinted.es/items/11303699389-bas-nike-tech-gris-2024-authentique"
-        },
-        {
-          "titulo": "Nike Tech Fleece Full Zip Hoodie Charcoal Grey Dark Green Wi",
-          "precio": 24.95,
-          "likes": 41,
-          "url": "https://www.vinted.es/items/11296855814-nike-tech-fleece-full-zip-hoodie-charcoal-grey-dark-green-windrunner-old-season-streetwear-drill"
-        }
-      ]
-    },
     {
       "nombre": "Tarjetas Nfc Google Rewiews",
       "talla": "",
@@ -90,17 +12,23 @@
       "mi_precio": 10.0,
       "coste": 2.5,
       "mercado": {
-        "anuncios": 86,
+        "anuncios": 87,
         "vistos": 96,
         "min": 1.0,
         "mediana": 2.0,
         "max": 54.0,
         "p25": 1.0,
-        "likes_mediana": 2.0,
-        "likes_max": 28
+        "likes_mediana": 2,
+        "likes_max": 41
       },
       "veredicto": "caro",
       "ejemplos": [
+        {
+          "titulo": "Tarjetas nfc Google review",
+          "precio": 1.0,
+          "likes": 41,
+          "url": "https://www.vinted.es/items/10524487180-tarjetas-nfc-google-review"
+        },
         {
           "titulo": "Tarjetas NFC de Google Review",
           "precio": 1.0,
@@ -112,12 +40,6 @@
           "precio": 1.01,
           "likes": 22,
           "url": "https://www.vinted.es/items/10980261308-nfc-para-resenas-de-google"
-        },
-        {
-          "titulo": "Tarjetas NFC Google Reviews",
-          "precio": 4.0,
-          "likes": 19,
-          "url": "https://www.vinted.es/items/10454619698-tarjetas-nfc-google-reviews"
         }
       ]
     },
@@ -129,13 +51,13 @@
       "mi_precio": 25.0,
       "coste": 30.0,
       "mercado": {
-        "anuncios": 19,
+        "anuncios": 18,
         "vistos": 96,
-        "min": 8.0,
-        "mediana": 20.0,
+        "min": 5.0,
+        "mediana": 19.75,
         "max": 90.0,
-        "p25": 12.0,
-        "likes_mediana": 12,
+        "p25": 9.0,
+        "likes_mediana": 11.5,
         "likes_max": 219
       },
       "veredicto": "caro",
@@ -149,14 +71,14 @@
         {
           "titulo": "Nike TN Airmax Negras",
           "precio": 40.0,
-          "likes": 50,
+          "likes": 57,
           "url": "https://www.vinted.es/items/11301379270-nike-tn-airmax-negras"
         },
         {
-          "titulo": "Nike TN negras",
-          "precio": 15.0,
-          "likes": 29,
-          "url": "https://www.vinted.es/items/11203737793-nike-tn-negras"
+          "titulo": "Nike Tn originales negras Talla 45",
+          "precio": 90.0,
+          "likes": 27,
+          "url": "https://www.vinted.es/items/7378850838-nike-tn-originales-negras-talla-45"
         }
       ]
     },
@@ -168,34 +90,34 @@
       "mi_precio": 50.0,
       "coste": 18.5,
       "mercado": {
-        "anuncios": 87,
+        "anuncios": 85,
         "vistos": 96,
-        "min": 10.0,
+        "min": 9.5,
         "mediana": 35.0,
-        "max": 100.0,
-        "p25": 25.9,
-        "likes_mediana": 16,
-        "likes_max": 145
+        "max": 185.0,
+        "p25": 27.5,
+        "likes_mediana": 18,
+        "likes_max": 117
       },
       "veredicto": "caro",
       "ejemplos": [
         {
-          "titulo": "Plumas north face",
-          "precio": 40.0,
-          "likes": 145,
-          "url": "https://www.vinted.es/items/10283045315-plumas-north-face"
-        },
-        {
           "titulo": "Chaqueta Original The North face",
           "precio": 30.0,
-          "likes": 116,
+          "likes": 117,
           "url": "https://www.vinted.es/items/10814320848-chaqueta-original-the-north-face"
         },
         {
           "titulo": "The North Face Classic Y2K Bomber Jacket Vintage 🇺🇸 Old Scho",
           "precio": 34.5,
-          "likes": 107,
+          "likes": 110,
           "url": "https://www.vinted.es/items/11269152042-the-north-face-classic-y2k-bomber-jacket-vintage-old-school-streetwear-old-money-fit"
+        },
+        {
+          "titulo": "The north face 700",
+          "precio": 62.0,
+          "likes": 65,
+          "url": "https://www.vinted.es/items/11289229246-the-north-face-700"
         }
       ]
     },
@@ -207,33 +129,33 @@
       "mi_precio": 85.0,
       "coste": 35.0,
       "mercado": {
-        "anuncios": 37,
+        "anuncios": 40,
         "vistos": 96,
         "min": 12.0,
         "mediana": 45.0,
         "max": 200.0,
-        "p25": 34.99,
-        "likes_mediana": 9,
-        "likes_max": 175
+        "p25": 28.0,
+        "likes_mediana": 8.0,
+        "likes_max": 199
       },
       "veredicto": "caro",
       "ejemplos": [
         {
           "titulo": "Asics Gel NYC Azul Blanco",
           "precio": 45.0,
-          "likes": 175,
+          "likes": 199,
           "url": "https://www.vinted.es/items/11302098086-asics-gel-nyc-azul-blanco"
         },
         {
           "titulo": "Asics GEL Kayano 14",
           "precio": 58.0,
-          "likes": 163,
+          "likes": 171,
           "url": "https://www.vinted.es/items/11263465556-asics-gel-kayano-14"
         },
         {
           "titulo": "Baskets ASICS Gel-Cumulus 16 - Bleu & Turquoise",
           "precio": 75.0,
-          "likes": 79,
+          "likes": 82,
           "url": "https://www.vinted.es/items/11267888466-baskets-asics-gel-cumulus-16-bleu-turquoise"
         }
       ]
@@ -249,10 +171,10 @@
         "anuncios": 94,
         "vistos": 96,
         "min": 10.0,
-        "mediana": 85.0,
+        "mediana": 88.0,
         "max": 280.0,
         "p25": 75.0,
-        "likes_mediana": 15.0,
+        "likes_mediana": 14.0,
         "likes_max": 253
       },
       "veredicto": "de mercado",
@@ -285,12 +207,12 @@
       "mi_precio": 80.0,
       "coste": 0.0,
       "mercado": {
-        "anuncios": 82,
+        "anuncios": 80,
         "vistos": 96,
         "min": 15.0,
-        "mediana": 79.0,
+        "mediana": 79.5,
         "max": 200.0,
-        "p25": 64.99,
+        "p25": 65.9,
         "likes_mediana": 7.0,
         "likes_max": 176
       },
@@ -305,52 +227,13 @@
         {
           "titulo": "Asics Kayano 14 Grises",
           "precio": 70.0,
-          "likes": 150,
+          "likes": 151,
           "url": "https://www.vinted.es/items/8755872855-asics-kayano-14-grises"
         },
         {
           "titulo": "ASICS Gel-Kayano 14  talla 45",
           "precio": 37.0,
-          "likes": 104,
-          "url": "https://www.vinted.es/items/10905843382-asics-gel-kayano-14-talla-45"
-        }
-      ]
-    },
-    {
-      "nombre": "Asics  Kayano 14 Negras",
-      "talla": "42",
-      "imagen": "data:image/jpeg;base64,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",
-      "unidades": 1,
-      "mi_precio": 80.0,
-      "coste": 35.0,
-      "mercado": {
-        "anuncios": 82,
-        "vistos": 96,
-        "min": 15.0,
-        "mediana": 79.0,
-        "max": 200.0,
-        "p25": 64.99,
-        "likes_mediana": 7.0,
-        "likes_max": 176
-      },
-      "veredicto": "de mercado",
-      "ejemplos": [
-        {
-          "titulo": "Asics Kayano 14 Negras",
-          "precio": 60.0,
-          "likes": 176,
-          "url": "https://www.vinted.es/items/6955976499-asics-kayano-14-negras"
-        },
-        {
-          "titulo": "Asics Kayano 14 Grises",
-          "precio": 70.0,
-          "likes": 150,
-          "url": "https://www.vinted.es/items/8755872855-asics-kayano-14-grises"
-        },
-        {
-          "titulo": "ASICS Gel-Kayano 14  talla 45",
-          "precio": 37.0,
-          "likes": 104,
+          "likes": 110,
           "url": "https://www.vinted.es/items/10905843382-asics-gel-kayano-14-talla-45"
         }
       ]
@@ -368,16 +251,16 @@
         "min": 20.0,
         "mediana": 65.0,
         "max": 180.0,
-        "p25": 45.0,
-        "likes_mediana": 10.0,
-        "likes_max": 60
+        "p25": 50.0,
+        "likes_mediana": 11.5,
+        "likes_max": 64
       },
       "veredicto": "barato",
       "ejemplos": [
         {
           "titulo": "Asics GEL-NYC cream/rose water talla 38 mujer",
           "precio": 60.0,
-          "likes": 60,
+          "likes": 64,
           "url": "https://www.vinted.es/items/11296616539-asics-gel-nyc-creamrose-water-talla-38-mujer"
         },
         {
@@ -387,10 +270,49 @@
           "url": "https://www.vinted.es/items/11105703092-asics-gel-nyc-cream-rose-water"
         },
         {
-          "titulo": "ASICS gel 11-30",
-          "precio": 64.9,
-          "likes": 39,
-          "url": "https://www.vinted.es/items/11287046307-asics-gel-11-30"
+          "titulo": "Sneakers ASICS Gel NYC Misura 43.5",
+          "precio": 65.0,
+          "likes": 53,
+          "url": "https://www.vinted.es/items/9897013978-sneakers-asics-gel-nyc-misura-435"
+        }
+      ]
+    },
+    {
+      "nombre": "Asics Gel Nyc Silver Gray",
+      "talla": "42",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTr8RnBMZ9MRdz8S2EgnQJ-JhaofCPR3LkkmM9Mu94l5Q&s=10",
+      "unidades": 1,
+      "mi_precio": 80.0,
+      "coste": 35.0,
+      "mercado": {
+        "anuncios": 65,
+        "vistos": 96,
+        "min": 19.99,
+        "mediana": 109.95,
+        "max": 160.0,
+        "p25": 65.0,
+        "likes_mediana": 8,
+        "likes_max": 179
+      },
+      "veredicto": "barato",
+      "ejemplos": [
+        {
+          "titulo": "ASICS Gel-Kayano 20 Cecilie Bahnsen Olive",
+          "precio": 140.0,
+          "likes": 179,
+          "url": "https://www.vinted.es/items/10293872036-asics-gel-kayano-20-cecilie-bahnsen-olive"
+        },
+        {
+          "titulo": "Asics Gel Kayano 14 / Blanc - Argenté",
+          "precio": 54.0,
+          "likes": 114,
+          "url": "https://www.vinted.es/items/11259271703-asics-gel-kayano-14-blanc-argente"
+        },
+        {
+          "titulo": "Asics Gel-Kahana 8 – Taglia 41.5 – Nuove con cartellino e sc",
+          "precio": 58.0,
+          "likes": 95,
+          "url": "https://www.vinted.es/items/11285489620-asics-gel-kahana-8-taglia-415-nuove-con-cartellino-e-scatola"
         }
       ]
     },
@@ -402,33 +324,33 @@
       "mi_precio": 55.0,
       "coste": 20.0,
       "mercado": {
-        "anuncios": 84,
+        "anuncios": 85,
         "vistos": 96,
-        "min": 8.0,
-        "mediana": 120.0,
+        "min": 45.0,
+        "mediana": 115.0,
         "max": 290.0,
         "p25": 110.0,
-        "likes_mediana": 11.0,
-        "likes_max": 184
+        "likes_mediana": 11,
+        "likes_max": 185
       },
       "veredicto": "barato",
       "ejemplos": [
         {
           "titulo": "Ugg Tasman basses marron",
           "precio": 115.0,
-          "likes": 184,
+          "likes": 185,
           "url": "https://www.vinted.es/items/7051231260-ugg-tasman-basses-marron"
         },
         {
           "titulo": "Ugg Tasman",
           "precio": 65.0,
-          "likes": 152,
+          "likes": 153,
           "url": "https://www.vinted.es/items/8363188405-ugg-tasman"
         },
         {
           "titulo": "Ugg Tasman",
           "precio": 115.0,
-          "likes": 139,
+          "likes": 141,
           "url": "https://www.vinted.es/items/6158942241-ugg-tasman"
         }
       ]
@@ -441,13 +363,52 @@
       "mi_precio": 50.0,
       "coste": 20.0,
       "mercado": {
-        "anuncios": 89,
+        "anuncios": 90,
         "vistos": 96,
         "min": 24.0,
         "mediana": 110.0,
         "max": 250.0,
-        "p25": 65.0,
-        "likes_mediana": 15,
+        "p25": 59.0,
+        "likes_mediana": 13.5,
+        "likes_max": 164
+      },
+      "veredicto": "barato",
+      "ejemplos": [
+        {
+          "titulo": "Nike tech Nocta",
+          "precio": 110.0,
+          "likes": 164,
+          "url": "https://www.vinted.es/items/7484578482-nike-tech-nocta"
+        },
+        {
+          "titulo": "Nike Tech X Nocta",
+          "precio": 120.0,
+          "likes": 127,
+          "url": "https://www.vinted.es/items/8411444453-nike-tech-x-nocta"
+        },
+        {
+          "titulo": "chandal nike tech nocta",
+          "precio": 170.0,
+          "likes": 100,
+          "url": "https://www.vinted.es/items/5839828973-chandal-nike-tech-nocta"
+        }
+      ]
+    },
+    {
+      "nombre": "Nike Tech Nocta",
+      "talla": "S",
+      "imagen": "data:image/jpeg;base64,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",
+      "unidades": 1,
+      "mi_precio": 50.0,
+      "coste": 20.0,
+      "mercado": {
+        "anuncios": 90,
+        "vistos": 96,
+        "min": 24.0,
+        "mediana": 110.0,
+        "max": 250.0,
+        "p25": 59.0,
+        "likes_mediana": 13.5,
         "likes_max": 164
       },
       "veredicto": "barato",
@@ -558,13 +519,13 @@
       "mi_precio": 20.0,
       "coste": 10.0,
       "mercado": {
-        "anuncios": 60,
+        "anuncios": 58,
         "vistos": 96,
         "min": 15.0,
-        "mediana": 50.0,
+        "mediana": 56.5,
         "max": 215.0,
-        "p25": 28.0,
-        "likes_mediana": 11.5,
+        "p25": 34.4,
+        "likes_mediana": 11.0,
         "likes_max": 405
       },
       "veredicto": "barato",
@@ -597,34 +558,34 @@
       "mi_precio": 20.0,
       "coste": 0.0,
       "mercado": {
-        "anuncios": 68,
+        "anuncios": 72,
         "vistos": 96,
         "min": 5.0,
-        "mediana": 47.83,
+        "mediana": 45.0,
         "max": 200.0,
         "p25": 24.0,
         "likes_mediana": 11.0,
-        "likes_max": 180
+        "likes_max": 181
       },
       "veredicto": "barato",
       "ejemplos": [
         {
           "titulo": "alo yoga conjunto top deportivo y legging",
           "precio": 175.0,
-          "likes": 180,
+          "likes": 181,
           "url": "https://www.vinted.es/items/8880602971-alo-yoga-conjunto-top-deportivo-y-legging"
-        },
-        {
-          "titulo": "Pantalon Alo Yoga  – Noir",
-          "precio": 45.65,
-          "likes": 170,
-          "url": "https://www.vinted.es/items/10534097988-pantalon-alo-yoga-noir"
         },
         {
           "titulo": "Alo Yoga viral tie dye shopper bag coquette swag gym girl fa",
           "precio": 24.0,
-          "likes": 157,
+          "likes": 161,
           "url": "https://www.vinted.es/items/11202277695-alo-yoga-viral-tie-dye-shopper-bag-coquette-swag-gym-girl-fall-winter"
+        },
+        {
+          "titulo": "Chaqueta Alo Yoga negra de borreguito con cremallera",
+          "precio": 60.0,
+          "likes": 149,
+          "url": "https://www.vinted.es/items/11290438741-chaqueta-alo-yoga-negra-de-borreguito-con-cremallera"
         }
       ]
     },
@@ -640,7 +601,7 @@
         "vistos": 96,
         "min": 10.0,
         "mediana": 45.0,
-        "max": 220.0,
+        "max": 150.0,
         "p25": 30.0,
         "likes_mediana": 6.0,
         "likes_max": 109
@@ -679,7 +640,7 @@
         "vistos": 96,
         "min": 10.0,
         "mediana": 45.0,
-        "max": 220.0,
+        "max": 150.0,
         "p25": 30.0,
         "likes_mediana": 6.0,
         "likes_max": 109
@@ -714,13 +675,13 @@
       "mi_precio": 50.0,
       "coste": 18.33,
       "mercado": {
-        "anuncios": 87,
+        "anuncios": 89,
         "vistos": 96,
         "min": 15.45,
         "mediana": 120.0,
         "max": 350.0,
         "p25": 109.0,
-        "likes_mediana": 6,
+        "likes_mediana": 7,
         "likes_max": 122
       },
       "veredicto": "barato",
@@ -732,10 +693,10 @@
           "url": "https://www.vinted.es/items/7423937744-chaqueta-the-north-face"
         },
         {
-          "titulo": "Polar the North face nuevo",
-          "precio": 45.0,
-          "likes": 87,
-          "url": "https://www.vinted.es/items/11297255105-polar-the-north-face-nuevo"
+          "titulo": "Forro polar north face",
+          "precio": 60.0,
+          "likes": 70,
+          "url": "https://www.vinted.es/items/10907941108-forro-polar-north-face"
         },
         {
           "titulo": "The North Face High Pile Nuptse S Borreguito y2k Streetwear",
@@ -753,33 +714,33 @@
       "mi_precio": 25.0,
       "coste": 0.0,
       "mercado": {
-        "anuncios": 89,
+        "anuncios": 90,
         "vistos": 96,
         "min": 14.99,
         "mediana": 120.0,
         "max": 680.0,
-        "p25": 65.0,
-        "likes_mediana": 5,
-        "likes_max": 83
+        "p25": 64.95,
+        "likes_mediana": 4.5,
+        "likes_max": 87
       },
       "veredicto": "barato",
       "ejemplos": [
         {
           "titulo": "The North Face Fleece Hoodie Full Zip Teal Turquoise Logo Em",
           "precio": 14.99,
-          "likes": 83,
+          "likes": 87,
           "url": "https://www.vinted.es/items/11294254115-the-north-face-fleece-hoodie-full-zip-teal-turquoise-logo-embroidered-womens-s-vintage"
         },
         {
           "titulo": "The North Face Polar Fleece Turquoise Blue Full Zip Logo Gir",
           "precio": 14.99,
-          "likes": 71,
+          "likes": 76,
           "url": "https://www.vinted.es/items/11248819106-the-north-face-polar-fleece-turquoise-blue-full-zip-logo-girls-xl-womens-s-m-vintage-y2k"
         },
         {
           "titulo": "The North Face Fleece Jacket Black Sherpa Full Zip Outdoor",
           "precio": 27.95,
-          "likes": 43,
+          "likes": 45,
           "url": "https://www.vinted.es/items/11175868607-the-north-face-fleece-jacket-black-sherpa-full-zip-outdoor"
         }
       ]
@@ -792,34 +753,34 @@
       "mi_precio": 30.0,
       "coste": 16.0,
       "mercado": {
-        "anuncios": 84,
+        "anuncios": 82,
         "vistos": 96,
         "min": 6.0,
-        "mediana": 70.0,
+        "mediana": 68.75,
         "max": 300.0,
         "p25": 50.0,
         "likes_mediana": 7.0,
-        "likes_max": 379
+        "likes_max": 380
       },
       "veredicto": "barato",
       "ejemplos": [
         {
           "titulo": "Zapatillas samba con lentejuelas de adidas talla 38",
           "precio": 84.5,
-          "likes": 379,
+          "likes": 380,
           "url": "https://www.vinted.es/items/10628593950-zapatillas-samba-con-lentejuelas-de-adidas-talla-38"
+        },
+        {
+          "titulo": "Adidas Samba Og Cracked Silver White",
+          "precio": 59.0,
+          "likes": 213,
+          "url": "https://www.vinted.es/items/11301900214-adidas-samba-og-cracked-silver-white"
         },
         {
           "titulo": "Zapatillas Adidas samba brillantes",
           "precio": 137.0,
           "likes": 191,
           "url": "https://www.vinted.es/items/9255108925-zapatillas-adidas-samba-brillantes"
-        },
-        {
-          "titulo": "Adidas Samba Og Cracked Silver White",
-          "precio": 59.0,
-          "likes": 169,
-          "url": "https://www.vinted.es/items/11301900214-adidas-samba-og-cracked-silver-white"
         }
       ]
     },
@@ -831,36 +792,56 @@
       "mi_precio": 30.0,
       "coste": 16.0,
       "mercado": {
-        "anuncios": 77,
+        "anuncios": 82,
         "vistos": 96,
-        "min": 5.0,
-        "mediana": 50.0,
-        "max": 114.0,
-        "p25": 32.0,
-        "likes_mediana": 28,
-        "likes_max": 184
+        "min": 6.0,
+        "mediana": 68.75,
+        "max": 300.0,
+        "p25": 50.0,
+        "likes_mediana": 7.0,
+        "likes_max": 380
       },
       "veredicto": "barato",
       "ejemplos": [
         {
-          "titulo": "Adidas samba burdeos talla 37",
-          "precio": 80.0,
-          "likes": 184,
-          "url": "https://www.vinted.es/items/11284705322-adidas-samba-burdeos-talla-37"
+          "titulo": "Zapatillas samba con lentejuelas de adidas talla 38",
+          "precio": 84.5,
+          "likes": 380,
+          "url": "https://www.vinted.es/items/10628593950-zapatillas-samba-con-lentejuelas-de-adidas-talla-38"
         },
         {
-          "titulo": "Adidas Samba EU40",
-          "precio": 95.0,
-          "likes": 116,
-          "url": "https://www.vinted.es/items/11283897219-adidas-samba-eu40"
+          "titulo": "Adidas Samba Og Cracked Silver White",
+          "precio": 59.0,
+          "likes": 213,
+          "url": "https://www.vinted.es/items/11301900214-adidas-samba-og-cracked-silver-white"
         },
         {
-          "titulo": "Adidas Samba OG sneakers bruin/geel",
-          "precio": 49.95,
-          "likes": 115,
-          "url": "https://www.vinted.es/items/11302588375-adidas-samba-og-sneakers-bruingeel"
+          "titulo": "Zapatillas Adidas samba brillantes",
+          "precio": 137.0,
+          "likes": 191,
+          "url": "https://www.vinted.es/items/9255108925-zapatillas-adidas-samba-brillantes"
         }
       ]
+    },
+    {
+      "nombre": "Asics  Kayano 14 Negras",
+      "talla": "42",
+      "imagen": "data:image/jpeg;base64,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",
+      "unidades": 1,
+      "mi_precio": 80.0,
+      "coste": 35.0,
+      "mercado": {
+        "anuncios": 0,
+        "vistos": 0,
+        "min": 0,
+        "mediana": 0,
+        "max": 0,
+        "p25": 0,
+        "likes_mediana": 0,
+        "likes_max": 0
+      },
+      "veredicto": "sin datos",
+      "ejemplos": []
     },
     {
       "nombre": "Dyson hd15eu",
@@ -906,21 +887,12 @@
   "top_compras": [
     {
       "nombre": "TN Negras",
-      "score": 4.48,
-      "demanda": 12,
-      "competencia": 19,
-      "precio_venta_sugerido": 20.0,
-      "precio_compra_max": 11.0,
-      "motivo": "12 ❤ de media · 19 anuncios parecidos"
-    },
-    {
-      "nombre": "Adidas Samba Plateadas",
-      "score": 3.33,
-      "demanda": 28,
-      "competencia": 77,
-      "precio_venta_sugerido": 50.0,
-      "precio_compra_max": 27.5,
-      "motivo": "28 ❤ de media · 77 anuncios parecidos"
+      "score": 4.46,
+      "demanda": 11.5,
+      "competencia": 18,
+      "precio_venta_sugerido": 19.75,
+      "precio_compra_max": 10.86,
+      "motivo": "11 ❤ de media · 18 anuncios parecidos"
     },
     {
       "nombre": "Cinturon Mont Blanc 120cm",
@@ -932,49 +904,58 @@
       "motivo": "2 ❤ de media · 3 anuncios parecidos"
     },
     {
-      "nombre": "Asics Gel Nyc Blue",
-      "score": 2.13,
-      "demanda": 9,
-      "competencia": 37,
-      "precio_venta_sugerido": 45.0,
-      "precio_compra_max": 24.75,
-      "motivo": "9 ❤ de media · 37 anuncios parecidos"
-    },
-    {
-      "nombre": "Asics Gel Nyc Silver Gray",
-      "score": 1.93,
-      "demanda": 15,
-      "competencia": 73,
-      "precio_venta_sugerido": 58.0,
-      "precio_compra_max": 31.9,
-      "motivo": "15 ❤ de media · 73 anuncios parecidos"
-    },
-    {
-      "nombre": "Alo Yoga Blanca",
-      "score": 1.79,
-      "demanda": 11.5,
-      "competencia": 60,
-      "precio_venta_sugerido": 50.0,
-      "precio_compra_max": 27.5,
-      "motivo": "11 ❤ de media · 60 anuncios parecidos"
-    },
-    {
       "nombre": "Chaqueta North Face Negra",
-      "score": 1.75,
-      "demanda": 16,
-      "competencia": 87,
+      "score": 2.0,
+      "demanda": 18,
+      "competencia": 85,
       "precio_venta_sugerido": 35.0,
       "precio_compra_max": 19.25,
-      "motivo": "16 ❤ de media · 87 anuncios parecidos"
+      "motivo": "18 ❤ de media · 85 anuncios parecidos"
     },
     {
       "nombre": "Asics Gel Nyc Cream",
-      "score": 1.62,
-      "demanda": 10.0,
+      "score": 1.84,
+      "demanda": 11.5,
       "competencia": 58,
       "precio_venta_sugerido": 65.0,
       "precio_compra_max": 35.75,
-      "motivo": "10 ❤ de media · 58 anuncios parecidos"
+      "motivo": "11 ❤ de media · 58 anuncios parecidos"
+    },
+    {
+      "nombre": "Asics Gel Nyc Blue",
+      "score": 1.8,
+      "demanda": 8.0,
+      "competencia": 40,
+      "precio_venta_sugerido": 45.0,
+      "precio_compra_max": 24.75,
+      "motivo": "8 ❤ de media · 40 anuncios parecidos"
+    },
+    {
+      "nombre": "Alo Yoga Blanca",
+      "score": 1.76,
+      "demanda": 11.0,
+      "competencia": 58,
+      "precio_venta_sugerido": 56.5,
+      "precio_compra_max": 31.08,
+      "motivo": "11 ❤ de media · 58 anuncios parecidos"
+    },
+    {
+      "nombre": "Alo Yoga Negra",
+      "score": 1.46,
+      "demanda": 11.0,
+      "competencia": 72,
+      "precio_venta_sugerido": 45.0,
+      "precio_compra_max": 24.75,
+      "motivo": "11 ❤ de media · 72 anuncios parecidos"
+    },
+    {
+      "nombre": "Nike Tech Nocta",
+      "score": 1.45,
+      "demanda": 13.5,
+      "competencia": 90,
+      "precio_venta_sugerido": 110.0,
+      "precio_compra_max": 60.5,
+      "motivo": "13 ❤ de media · 90 anuncios parecidos"
     }
   ]
 }
